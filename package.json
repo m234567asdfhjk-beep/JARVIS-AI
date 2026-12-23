@@ -1,0 +1,14 @@
+{
+  "name": "jarvis-ai-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure backend for the JARVIS Android app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "openai": "^5.20.0"
+  }
+}
